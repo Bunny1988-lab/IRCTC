@@ -1,12 +1,9 @@
-
 package com.irctc.jyot;
 
 public class Station implements Comparable<Station> {
-
     private String stationName;
     private String city;
     private int platformCount;
-
     public Station(String stationName, String city, int platformCount) {
         this.stationName = stationName;
         this.city = city;
@@ -25,6 +22,10 @@ public class Station implements Comparable<Station> {
         return stationName;
     }
 
+    public int getPlatformCount() {
+        return platformCount;
+    }
+
     public String getCity() {
         return city;
     }
@@ -32,6 +33,6 @@ public class Station implements Comparable<Station> {
     @Override
     public String toString() {
         return String.format("%-25s | %-18s | Platforms: %d",
-                stationName, city, platformCount);
+        stationName, city, platformCount);
     }
 }
