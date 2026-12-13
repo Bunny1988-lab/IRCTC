@@ -1,12 +1,11 @@
-
 package com.irctc.jyot;
 
+import com.irctc.jyot.Route;
 import com.irctc.harbin.Coach;
 import java.util.ArrayList;
 import java.util.List;
 
 public class Train implements Comparable<Train> {
-
     private String trainNumber;
     private String trainName;
     private String trainType;
@@ -15,7 +14,7 @@ public class Train implements Comparable<Train> {
     private Route route;
     private List<Coach> coaches;
     public Train(String trainNumber, String trainName, String trainType,
-                 String sourceCity, String destinationCity, Route route) {
+    String sourceCity, String destinationCity, Route route) {
         this.trainNumber = trainNumber;
         this.trainName = trainName;
         this.trainType = trainType;
@@ -97,6 +96,6 @@ public class Train implements Comparable<Train> {
     @Override
     public String toString() {
         return String.format("%-6s | %-24s | %-12s | %s -> %s | Total Seats: %d",
-                trainNumber, trainName, trainType, sourceCity, destinationCity, getTotalSeats());
+        trainNumber, trainName, trainType, sourceCity, destinationCity, getTotalSeats());
     }
 }
