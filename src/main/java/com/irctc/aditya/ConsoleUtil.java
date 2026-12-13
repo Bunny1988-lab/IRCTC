@@ -3,9 +3,7 @@ package com.irctc.aditya;
 import java.util.Scanner;
 
 public class ConsoleUtil {
-
     private static final Scanner SCANNER = new Scanner(System.in);
-
     public static void printHeader(String title) {
         System.out.println();
         System.out.println("========================================");
@@ -55,7 +53,6 @@ public class ConsoleUtil {
             }
         }
     }
-
 
     public static void pressEnterToContinue() {
         System.out.print("\nPress [Enter] to continue...");
