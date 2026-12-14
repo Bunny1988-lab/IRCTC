@@ -1,12 +1,10 @@
 package com.irctc.divi;
 
 public class Admin extends User {
-
     private String employeeId;
     private String department;
-
     public Admin(String userId, String username, String password, String fullName,
-                 String email, String phone, String employeeId, String department) {
+    String email, String phone, String employeeId, String department) {
         super(userId, username, password, fullName, email, phone, "ADMIN");
         this.employeeId = employeeId;
         this.department = department;
@@ -24,5 +22,7 @@ public class Admin extends User {
         System.out.println("Privilege  : FULL ACCESS (Add Trains, Stations, Schedules)");
         System.out.println("=========================================");
     }
-
+    public String getEmployeeId() { return employeeId; }
+    public String getDepartment() { return department; }
 }
+    

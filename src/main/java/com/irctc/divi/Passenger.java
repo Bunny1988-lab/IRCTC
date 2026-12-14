@@ -4,15 +4,13 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Passenger extends User {
-
     // Removed: no-argument Passenger() constructor.
     // The application always creates passengers with complete registration details.
     private int age;
     private String gender;
     private List<String> bookedPnrs;
-
     public Passenger(String userId, String username, String password, String fullName,
-                     String email, String phone, int age, String gender) {
+    String email, String phone, int age, String gender) {
         super(userId, username, password, fullName, email, phone, "PASSENGER");
         this.age = age;
         this.gender = gender;
@@ -39,6 +37,11 @@ public class Passenger extends User {
         }
     }
 
+    public void removePnr(String pnr) {
+        if (pnr != null) {
+            bookedPnrs.remove(pnr);
+        }
+    }
     // Removed: removePnr(), setAge(), setGender(),
     // getBookedPnrs(), and setBookedPnrs().
     // These methods had no callers or runtime effect.
@@ -49,5 +52,4 @@ public class Passenger extends User {
     public String getGender() {
         return gender;
     }
-
 }
