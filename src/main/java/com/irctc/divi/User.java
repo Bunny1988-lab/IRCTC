@@ -1,7 +1,6 @@
 package com.irctc.divi;
 
 public abstract class User {
-
     protected String userId;
     protected String username;
     protected String password;
@@ -9,7 +8,6 @@ public abstract class User {
     protected String email;
     protected String phone;
     protected String role;
-
     public User(String userId, String username, String password, String fullName, String email, String phone, String role) {
         this.userId = userId;
         this.username = username;
@@ -21,7 +19,6 @@ public abstract class User {
     }
 
     public abstract void displayProfile();
-
     public String getUsername() {
         return username;
     }
@@ -41,9 +38,12 @@ public abstract class User {
     @Override
     public String toString() {
         return "User{" +
-                "username='" + username + '\'' +
-                ", fullName='" + fullName + '\'' +
-                ", role='" + role + '\'' +
-                '}';
+        "username='" + username + '\'' +
+        ", fullName='" + fullName + '\'' +
+        ", role='" + role + '\'' +
+        '}';
     }
+    public String getUserId() { return userId; }
+    public String getEmail() { return email; }
+    public String getPhone() { return phone; }
 }
