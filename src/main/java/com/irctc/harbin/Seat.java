@@ -1,12 +1,19 @@
 package com.irctc.harbin;
 
 public class Seat {
+    private String coachCode = "";
+    public void setCoachCode(String code) {
+        coachCode = code;
+    }
+
+    public String getCoachCode() {
+        return coachCode;
+    }
 
     private int seatNumber;
     private String berthType;
     private boolean isBooked;
     private String passengerName;
-
     public Seat(int seatNumber, String berthType) {
         this.seatNumber = seatNumber;
         this.berthType = berthType;
@@ -43,6 +50,6 @@ public class Seat {
     @Override
     public String toString() {
         return String.format("Seat %2d [%-10s] - %s",
-                seatNumber, berthType, (isBooked ? "BOOKED (" + passengerName + ")" : "AVAILABLE"));
+        seatNumber, berthType, (isBooked ? "BOOKED (" + passengerName + ")" : "AVAILABLE"));
     }
 }
